@@ -2,7 +2,7 @@
 How to estimate the continuous Boyce Index proposed by Hirzel et al. 2006.
 
 The R script is aimed at estimating the continuous Boyce Index proposed by Hirzel et al. 2006
-(see also Boyce et al. 2002) to evaluate the accuracy of predictions yielded from spatial models.
+(see also Boyce et al. 2002) to evaluate the accuracy of binary predictions yielded from spatial models.
 
 References used:
 
